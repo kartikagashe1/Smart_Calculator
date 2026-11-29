@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartCalc | Modern Calculator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <main class="calculator-container">
+
+        <!-- Calculator Header -->
+        <header class="calculator-header">
+            <div>
+                <h1>Smart<span>Calc.</span></h1>
+                <p>Simple. Smart. Accurate.</p>
+            </div>
+
+            <div class="status-dot"></div>
+        </header>
+
+
+        <!-- Calculator Display -->
+        <section class="display-container">
+
+            <div id="expression" class="expression">
+                Ready to calculate
+            </div>
+
+            <div id="display" class="display" aria-live="polite">
+                0
+            </div>
+
+        </section>
+
+
+        <!-- Calculator Buttons -->
+        <section class="buttons">
+
+            <!-- First Row -->
+            <button class="btn utility" data-action="clear">AC</button>
+            <button class="btn utility" data-action="sign">±</button>
+            <button class="btn utility" data-action="percent">%</button>
+            <button class="btn operator" data-action="operator" data-value="/">÷</button>
+
+            <!-- Second Row -->
+            <button class="btn" data-number="7">7</button>
+            <button class="btn" data-number="8">8</button>
+            <button class="btn" data-number="9">9</button>
+            <button class="btn operator" data-action="operator" data-value="*">×</button>
+
+            <!-- Third Row -->
+            <button class="btn" data-number="4">4</button>
+            <button class="btn" data-number="5">5</button>
+            <button class="btn" data-number="6">6</button>
+            <button class="btn operator" data-action="operator" data-value="-">−</button>
+
+            <!-- Fourth Row -->
+            <button class="btn" data-number="1">1</button>
+            <button class="btn" data-number="2">2</button>
+            <button class="btn" data-number="3">3</button>
+            <button class="btn operator" data-action="operator" data-value="+">+</button>
+
+            <!-- Fifth Row -->
+            <button class="btn delete" data-action="delete">DEL</button>
+            <button class="btn" data-number="0">0</button>
+            <button class="btn" data-action="decimal">.</button>
+            <button class="btn equals" data-action="equals">=</button>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="calculator-footer">
+            <p>Designed with ❤️ by Kartik</p>
+            <p>CodeAlpha Internship Project - Task 2</p>
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
