@@ -92,4 +92,4 @@ The calculator supports testing of:
 
 **Program:** CodeAlpha Frontend Development Internship  
 **Task:** Task 2 – Build a Calculator  
-**Developer:** Kartik Ag
+**Developer:** Kartik
